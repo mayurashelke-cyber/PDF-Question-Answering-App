@@ -1,0 +1,7 @@
+streamlit
+PyPDF2
+langchain
+langchain-groq
+langchain-text-splitters
+chromadb
+python-dotenv
