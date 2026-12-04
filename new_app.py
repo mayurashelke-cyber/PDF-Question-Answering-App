@@ -4,7 +4,12 @@ from langchain_groq import ChatGroq
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from dotenv import load_dotenv
 import chromadb
+import os
+
 load_dotenv()
+
+if "GROQ_API_KEY" in st.secrets:
+    os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
 uploaded_file = st.file_uploader("Upload PDF File", type=["pdf"])
 
 if uploaded_file is None:
